@@ -71,6 +71,9 @@
       outline-offset: 3px;
     }
   }
+  .version{
+    font-size: 10px;
+  }
 }
 
 @media (max-width: 768px) {
@@ -88,7 +91,7 @@
 
 @media (max-width: 480px) {
   .Card {
-    min-height: 0;
+    height: 100%;
     padding: 22px 14px;
     gap: 18px;
 

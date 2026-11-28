@@ -61,6 +61,7 @@ const Card = () => {
         doneTask={donetask}
         removeTask={removeTask}
       />
+      <p className={styles.version}>version 1.0.0</p>
     </div>
   );
 };
