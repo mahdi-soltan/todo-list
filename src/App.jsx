@@ -1,12 +1,13 @@
-import React, { useState } from 'react'
+import Card from './components/Card'
+import MainContainer from './components/mainContainer'
 
 const App = () => {
-  const[text,setText]=useState("")
   return (
-    <div>
-      <input type="text" value={text} onChange={(e)=>{setText(e.target.value)}} />
-      <p>num of carecter:{text.length}</p>
-    </div>
+    <>
+    <MainContainer>
+     <Card/>
+    </MainContainer>
+    </>
   )
 }
 

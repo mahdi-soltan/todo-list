@@ -1,0 +1,185 @@
+
+.container {
+  width: 100%;
+  position: relative;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+
+  padding: 12px;
+  margin-bottom: 2px;
+
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    border-color: #bfdbfe;
+    box-shadow: 0 5px 12px rgba(15, 23, 42, 0.08);
+  }
+
+  .task {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+
+    color: #334155;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.6;
+
+    overflow-wrap: anywhere;
+  }
+
+  .btnBox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+  }
+
+  .befordoneBtn,
+  .donebtn,
+  .removeBtn {
+    padding: 8px 12px;
+
+    border: none;
+    border-radius: 7px;
+
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+
+    cursor: pointer;
+    transition: 0.2s ease;
+
+    &:hover {
+      transform: translateY(-2px);
+    }
+
+    &:active {
+      transform: scale(0.96);
+    }
+
+    &:focus-visible {
+      outline: 3px solid #93c5fd;
+      outline-offset: 3px;
+    }
+  }
+
+  .befordoneBtn {
+    background-color: #16a34a;
+
+    &:hover {
+      background-color: #15803d;
+    }
+  }
+
+  .donebtn {
+    background-color: #64748b;
+    cursor: default;
+
+    &:hover {
+      transform: none;
+    }
+  }
+
+  .removeBtn {
+    background-color: #ef4444;
+
+    &:hover {
+      background-color: #dc2626;
+    }
+  }
+
+  // Completed Task
+  &.completed {
+    background-color: #ecfdf5;
+    border: 1px solid #86efac;
+    box-shadow: none;
+
+    .task {
+      color: #64748b;
+      text-decoration: line-through;
+      opacity: 0.8;
+    }
+
+    .donebtn {
+      background-color: #64748b;
+    }
+
+    &:hover {
+      transform: none;
+    }
+  }
+}
+
+// Tablet
+@media (max-width: 768px) {
+  .container {
+    gap: 8px;
+    padding: 10px;
+
+    .btnBox {
+      gap: 6px;
+    }
+
+    .befordoneBtn,
+    .donebtn,
+    .removeBtn {
+      padding: 7px 9px;
+      font-size: 11px;
+    }
+  }
+}
+
+// Mobile
+@media (max-width: 480px) {
+  .container {
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px;
+
+    .task {
+      font-size: 13px;
+    }
+
+    .btnBox {
+      width: 100%;
+      justify-content: flex-end;
+      gap: 8px;
+    }
+
+    .befordoneBtn,
+    .donebtn,
+    .removeBtn {
+      padding: 7px 12px;
+      font-size: 11px;
+    }
+  }
+}
+
+@media (hover: none) {
+  .container:hover {
+    transform: none;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+  }
+
+  .befordoneBtn:hover,
+  .donebtn:hover,
+  .removeBtn:hover {
+    transform: none;
+  }
+}
