@@ -1,5 +1,5 @@
 import Card from './components/Card'
-import MainContainer from './components/mainContainer'
+import MainContainer from './components/MainContainer'
 
 const App = () => {
   return (
